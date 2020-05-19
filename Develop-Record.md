@@ -6,9 +6,11 @@
     - https://qiita.com/SYM_simu/items/831c13606df8bc1d7baf
   - HTML記述
 - 5/11週：
-  - CSSコーディング
+  - CSSコーディング　【一通り完】
 - 5/18週：
-  - HTML/CSS見直し、CSS設計補強
+  - CSS設計補強
+  - HTML/CSS見直し
 - 5/25週
-  - CSS一部レイアウト変更
+  - CSS修正
+- 6/1週
   - TS勉強/実装

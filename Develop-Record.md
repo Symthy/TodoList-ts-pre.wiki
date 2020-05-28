@@ -1,21 +1,29 @@
 ## 開発記録
 開発開始：2020/5/3  月曜～日曜の1週間スプリント区切り
 - 5/4週：
-  - webpack ビルド環境構築 
-    - https://github.com/Symthy/TodoList-ts-pre/tree/record/first-webpack-introduction
-    - https://qiita.com/SYM_simu/items/831c13606df8bc1d7baf
-  - HTML記述
+  - 実績
+    - webpack ビルド環境構築 
+      - https://github.com/Symthy/TodoList-ts-pre/tree/record/first-webpack-introduction
+      - https://qiita.com/SYM_simu/items/831c13606df8bc1d7baf
+    - HTML記述
 - 5/11週：
-  - CSSコーディング　【一通り完】
+  - 実績
+    - CSSコーディング(一通り完)　
+      - PR Open: https://github.com/Symthy/TodoList-ts-pre/pull/2
+      - 修正前ソース：https://github.com/Symthy/TodoList-ts-pre/tree/record/before-refactor-flocss-modoki
 - 5/18週：
-  - CSS設計勉強
-  - HTML/CSS見直し
-  - **CSS修正**
+  - 予定
+    - CSS設計勉強、HTML/CSS見直し
+  - 実績 
+    - CSS設計勉強、HTML/CSS見直し、**CSS修正(開始)**
 - 5/25週
-  - CSS修正
-  - TS勉強
+  - 予定
+    - CSS修正、TS勉強
+  - 実績
+    - CSS修正(完了)
+      - PR Closed: https://github.com/Symthy/TodoList-ts-pre/pull/2
+      - 修正後ソース：https://github.com/Symthy/TodoList-ts-pre/tree/record/after-refactor-flocss-modoki-to-precss
 - 6/1週
-  - TS勉強/実装
+  - 予定
+    - TS勉強/実装
 
-
-通常字：予定→予定通り、太字：前倒し、下線字：遅延

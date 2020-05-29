@@ -8,7 +8,7 @@
     - HTML記述
 - 5/11週：
   - 実績
-    - CSSコーディング(一通り完)　
+    - CSSコーディング(一通り完-PR)　
       - PR Open: https://github.com/Symthy/TodoList-ts-pre/pull/2
       - 修正前ソース：https://github.com/Symthy/TodoList-ts-pre/tree/record/before-refactor-flocss-modoki
 - 5/18週：
@@ -20,10 +20,12 @@
   - 予定
     - CSS修正、TS勉強
   - 実績
-    - CSS修正(完了)
+    - CSS修正(完了-PRマージ)、TS勉強
       - PR Closed: https://github.com/Symthy/TodoList-ts-pre/pull/2
       - 修正後ソース：https://github.com/Symthy/TodoList-ts-pre/tree/record/after-refactor-flocss-modoki-to-precss
-- 6/1週
+      - TS勉強： https://www.udemy.com/course/typescript-complete/learn/lecture/17877666#overview
+- 6/1週 (以降DBの勉強優先のため速度落とす）
   - 予定
     - TS勉強/実装
+    - 
 

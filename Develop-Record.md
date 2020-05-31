@@ -23,9 +23,12 @@
     - CSS修正(完了-PRマージ)、TS勉強
       - PR Closed: https://github.com/Symthy/TodoList-ts-pre/pull/2
       - 修正後ソース：https://github.com/Symthy/TodoList-ts-pre/tree/record/after-refactor-flocss-modoki-to-precss
-      - TS勉強： https://www.udemy.com/course/typescript-complete/learn/lecture/17877666#overview
+      - TS勉強開始： https://www.udemy.com/course/typescript-complete/learn/lecture/17877666#overview
+      - クラス設計開始
 - 6/1週 (以降DBの勉強優先のため速度落とす）
   - 予定
     - TS勉強/実装
-    - 
-
+    - クラス設計
+- 6/8週
+  - 予定
+    - 実装(View～ViewModel) ※html/cssの修正必要箇所は適宜修正

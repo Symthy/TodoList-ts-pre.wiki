@@ -34,7 +34,8 @@
     - TS勉強/実装
     - クラス設計
   - 実績
-    - クラス設計(ひとまず完了 ※View部分だけは実装しながら適宜クラス分け)  /doc/class.pu
+    - クラス設計(ひとまず完了 ※View部分だけは実装しながら適宜クラス分け)
+      - /doc/class.pu
     - TS勉強(ひとまず完了)： https://www.udemy.com/course/typescript-complete/learn/lecture/17877666#overview
       - **練習としてお試しリファクタ**： https://github.com/Symthy/TS-practice_HelthManageApp
 - 6/8週

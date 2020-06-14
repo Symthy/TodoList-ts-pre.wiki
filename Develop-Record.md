@@ -1,5 +1,7 @@
 ## 開発記録
+
 開発開始：2020/5/3  月曜～日曜の1週間スプリント区切り
+
 完了目標：2020/7E
 
 ### 予定/実績
@@ -41,6 +43,17 @@
 - 6/8週
   - 予定
     - 実装(View～ViewModel) ：Create Task
+  - 実績
+    - 実装(View～ViewModel) ：Create Task 途中まで
+      - タスク詳細入力用ウィンドウを出す機能作っていたが途中で不要だと気付き時間喰った
+      - クラス設計時の検討不足（
+        - シングルトンの排除ができなかったからFactoryクラス用意しないとダメだった
+          - シングルトン使い方簡易メモ：https://twitter.com/SYM_souten/status/1271748830124404736
+      - TypeScriptのBuilderパターンの最適な書き方分からず時間を喰った
+        - https://github.com/Symthy/TodoList-ts-pre/issues/4
 - 6/15週
   - 予定
-    - 実装(View～ViewModel) 
+    - 実装(View～ViewModel) Create Task 続き + Delete Task 
+- 6/22週
+  - 予定
+    - 実装(View～ViewModel)

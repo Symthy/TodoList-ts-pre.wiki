@@ -46,8 +46,8 @@
   - 実績
     - 実装(View～ViewModel) ：Create Task 途中まで
       - タスク詳細入力用ウィンドウを出す機能作っていたが途中で不要だと気付き時間喰った
-      - クラス設計時の検討不足（
-        - シングルトンの排除ができなかったからFactoryクラス用意しないとダメだった
+      - クラス設計時の検討不足
+        - シングルトンの排除ができなかったからFactoryクラス用意して依存関係切り離さないをとダメだった
           - シングルトン使い方簡易メモ：https://twitter.com/SYM_souten/status/1271748830124404736
       - TypeScriptのBuilderパターンの最適な書き方分からず時間を喰った
         - https://github.com/Symthy/TodoList-ts-pre/issues/4

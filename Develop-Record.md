@@ -53,7 +53,7 @@
         - https://github.com/Symthy/TodoList-ts-pre/issues/4
 - 6/15週
   - 予定
-    - 実装(View～ViewModel) Create Task 続き + Delete Task 
+    - 実装(View～ViewModel) Create Task 完了　~~続き + Delete Task~~ 
 - 6/22週
   - 予定
     - 実装(View～ViewModel)

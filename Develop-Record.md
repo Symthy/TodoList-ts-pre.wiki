@@ -54,6 +54,31 @@
 - 6/15週
   - 予定
     - 実装(View～ViewModel) Create Task 完了　~~続き + Delete Task~~ 
+  - 実績
+    - 実装(View～ViewModel) Create Task 完了 + ViewModelの基盤機構完成
+      - ソース：https://github.com/Symthy/TodoList-ts-pre/commit/7b9226937508dce162486429920bafedaf3c235f
+      - ViewModel部分のクラス設計が大雑把すぎたんで、Create Taskの実装が1週間程で終わると誤認していた
+      - View～ViewModel～Modelでやり取りするデータ形式をどうするかが、ふわっとしていたのもある
+        - そこを今回の実装で固めた。**※まだしっくり来てないので後で変えるかも**
+      - 6/8週の遅延の実態は、ViewModelの基盤機構を完成させるのに必要な実装量の多さが見えてなかっただけ
+      - 2週間での実装量
+        - TypeScript: 601 [step]  20 [file]　　※クラス設計時：9 [file]
+     
 - 6/22週
   - 予定
-    - 実装(View～ViewModel)
+    - 実装(View～ViewModel)：Delete Task (HTML/CSSに追加要) 途中まで
+    - ※DBの勉強に専念のため、余裕があればやる程度
+
+- 6/29週
+  - 予定
+    - 実装(View～ViewModel)：Delete Task 続き + Update Task 途中まで
+
+- 7/6週
+
+- 7/13週
+
+- 7/20週
+
+- 7/27週
+
+- 8/3週

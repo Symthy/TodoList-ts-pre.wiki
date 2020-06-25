@@ -61,13 +61,18 @@
       - View～ViewModel～Modelでやり取りするデータ形式をどうするかが、ふわっとしていたのもある
         - そこを今回の実装で固めた。**※まだしっくり来てないので後で変えるかも**
       - 6/8週の遅延の実態は、ViewModelの基盤機構を完成させるのに必要な実装量の多さが見えてなかっただけ
+        - ふわっとした部分があるのは分かっていたから、そこを固めるためにある程度時間喰う前提でいるべきだった
       - 2週間での実装量
         - TypeScript: 601 [step]  20 [file]　　※クラス設計時：9 [file]
      
 - 6/22週
   - 予定
-    - 実装(View～ViewModel)：Delete Task (HTML/CSSに追加要) 途中まで
+    - 実装(View～ViewModel)：Delete Task (HTML/CSSに追加要) **ViewModelBuilder周りにミスあったため修正**
     - ※DBの勉強に専念のため、余裕があればやる程度
+  - 実績
+    - 実装(View～ViewModel)
+      - ViewModelBuilder周りのミス修正＆リファクタ 
+        - https://github.com/Symthy/TodoList-ts-pre/blob/db17fbd173e462a5c9e9578cf28c8bd9c6ceae3f/src/ts/main/viewModelBuilderFactory.ts
 
 - 6/29週
   - 予定

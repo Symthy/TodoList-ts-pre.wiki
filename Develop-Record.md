@@ -72,13 +72,17 @@
   - 実績
     - 実装(View～ViewModel)
       - ViewModelBuilder周りのミス修正＆リファクタ 
-        - https://github.com/Symthy/TodoList-ts-pre/blob/db17fbd173e462a5c9e9578cf28c8bd9c6ceae3f/src/ts/main/viewModelBuilderFactory.ts
-
+        - https://github.com/Symthy/TodoList-ts-pre/blob/eb2f47c0d4150f93d463fd431232ba9748181fcd/src/ts/main/viewModelBuilderFactory.ts
+      - Delete Task ほぼ完成（一部バグ残し）
+        - コンテキストメニュー追加：https://twitter.com/SYM_souten/status/1277200311229116419
+        - イベントリスナーの登録し直しが上手く行かず、多重登録になっている
 - 6/29週
   - 予定
-    - 実装(View～ViewModel)：Delete Task 続き + Update Task 途中まで
+    - 実装(View～ViewModel)：Delete Task 続き
 
 - 7/6週
+  - 予定
+    - 実装(View～ViewModel)：Task State Change
 
 - 7/13週
 

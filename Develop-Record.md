@@ -76,6 +76,8 @@
       - Delete Task ほぼ完成（一部バグ残し）
         - コンテキストメニュー追加：https://twitter.com/SYM_souten/status/1277200311229116419
         - イベントリスナーの登録し直しが上手く行かず、多重登録になっている
+  - 実装量
+    - TypeScript：738 (+127) [step]、SCSS：641 (+42) [step]、HTML：279 (+19) [step]   
 - 6/29週
   - 予定
     - 実装(View～ViewModel)：Delete Task 続き

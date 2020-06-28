@@ -68,7 +68,6 @@
 - 6/22週
   - 予定
     - 実装(View～ViewModel)：Delete Task (HTML/CSSに追加要) **ViewModelBuilder周りにミスあったため修正**
-    - ※DBの勉強に専念のため、余裕があればやる程度
   - 実績
     - 実装(View～ViewModel)
       - ViewModelBuilder周りのミス修正＆リファクタ 

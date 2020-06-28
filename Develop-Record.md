@@ -74,6 +74,8 @@
         - https://github.com/Symthy/TodoList-ts-pre/blob/eb2f47c0d4150f93d463fd431232ba9748181fcd/src/ts/main/viewModelBuilderFactory.ts
       - Delete Task ほぼ完成（一部バグ残し）
         - コンテキストメニュー追加：https://twitter.com/SYM_souten/status/1277200311229116419
+          - MutationObserverで CreateTask で後から追加した要素にもイベントリスナー設定
+          - event.currentTargetでクリックされたTodoを特定/取得
         - イベントリスナーの登録し直しが上手く行かず、多重登録になっている
   - 実装量
     - TypeScript：738 (+127) [step]、SCSS：641 (+42) [step]、HTML：279 (+19) [step]   

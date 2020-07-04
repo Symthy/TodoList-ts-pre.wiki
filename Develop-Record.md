@@ -85,9 +85,11 @@
   - 実績
     - 実装(View～ViewModel)：
       - Delete Task 続き
+        - イベントリスナー多重登録問題解決：https://github.com/Symthy/TodoList-ts-pre/issues/11
       - **Task State Change**
+        - コンテキストメニューに追加
   - 実装量
-   - TypeScript：851 (+113) [step]、SCSS：641 (+0) [step]、HTML：279 (+0) [step] 
+    - TypeScript：851 (+113) [step]、SCSS：641 (+0) [step]、HTML：279 (+0) [step] 
 
 - 7/6週
   - 予定

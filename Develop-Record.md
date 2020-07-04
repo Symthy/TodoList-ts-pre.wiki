@@ -83,7 +83,9 @@
   - 予定
     - 実装(View～ViewModel)：Delete Task 続き
   - 実績
-    - 実装(View～ViewModel)：Delete Task 続き + **Task State Change**
+    - 実装(View～ViewModel)：
+      - Delete Task 続き
+      - **Task State Change**
   - 実装量
    - TypeScript：851 (+113) [step]、SCSS：641 (+0) [step]、HTML：279 (+0) [step] 
 
@@ -92,6 +94,8 @@
     - 実装(View～ViewModel)：Update Task 途中まで (HTML/CSS修正)
 
 - 7/13週
+  - 予定
+    - 実装(View～ViewModel)：Update Task 
 
 - 7/20週
 

@@ -94,13 +94,20 @@
 
 - 7/6週
   - 予定
-    - 実装(View～ViewModel)：Update Task 途中まで (HTML/CSS修正)
-      - ダブルクリックで要素変換/他領域クリックで元に戻る
-      - ヘッドボタンクリックで詳細表示/他領域クリックで非表示
+    - 実装(View～ViewModel)：
+      - **View部のリファクタ（イベントリスナー登録機構定義）**
+      - Update Task 途中まで (HTML/CSS修正込)
+        - ダブルクリックで要素を入力フォームに変換/他領域クリックで元に戻る
+  - 実績
+    - 実装(View～ViewModel)：
+      - View部のリファクタ（イベントリスナー登録機構定義）
+        - ※ViewModelへの依存一極化し忘れたので Update Task 終わったらリファクタ
+      - Update Task 途中まで (HTML/CSS修正込)
+        - ダブルクリックで要素を入力フォームに変換 実装中（まだ動かず
 
 - 7/13週
   - 予定
-    - 実装(View～ViewModel)：Update Task 
+    - 実装(View～ViewModel)：Update Task 続き
 
 - 7/20週
 
@@ -111,4 +118,5 @@
 
 ## Todo
 
-- HTML要素へのイベントリスナー登録周りの構成を考えないかん
+- ~~HTML要素へのイベントリスナー登録周りの構成を考えないかん~~
+-  ViewModelへの依存一極化

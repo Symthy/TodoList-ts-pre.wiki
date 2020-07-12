@@ -101,6 +101,7 @@
   - 実績
     - 実装(View～ViewModel)：
       - View部のリファクタ（イベントリスナー登録機構定義）
+        - https://github.com/Symthy/TodoList-ts-pre/commit/54178b6143ef5c94ef04ce9979a8cf43b2db95e2
         - ※ViewModelへの依存一極化し忘れたので Update Task 終わったらリファクタ
       - Update Task 途中まで (HTML/CSS修正込)
         - ダブルクリックで要素を入力フォームに変換 実装中（まだ動かず

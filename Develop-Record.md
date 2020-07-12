@@ -104,6 +104,8 @@
         - ※ViewModelへの依存一極化し忘れたので Update Task 終わったらリファクタ
       - Update Task 途中まで (HTML/CSS修正込)
         - ダブルクリックで要素を入力フォームに変換 実装中（まだ動かず
+  - 実装量
+    - TypeScript：1087 (+186) [step]、SCSS：641 (+0) [step]、HTML：281 (+2) [step] 
 
 - 7/13週
   - 予定

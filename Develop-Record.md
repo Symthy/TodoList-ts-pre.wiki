@@ -114,6 +114,8 @@
   - 実績
     - 実装(View～ViewModel)：Update Task 続き
       - ダブルクリックで要素を入力フォームに変換： タイトルのみ完了、他一通り実装/動作未確認
+      - Union型とstring型の比較時に出たエラー解消：https://github.com/Symthy/TodoList-ts-pre/issues/15
+        - 結論：Union型の引数にstringの互換性あると明示するだけだった（難しく考えすぎて時間喰った）
     - TSLint → ESLint 移行 & 警告潰し
   - 実装量
     - TypeScript：1216 (+129) [step]、SCSS：655 (+14) [step]、HTML：281 (+0) [step] 

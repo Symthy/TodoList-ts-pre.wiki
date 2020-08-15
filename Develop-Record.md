@@ -138,17 +138,29 @@
     - 実装(View～ViewModel)：Update Task 続き
       - 以下の実装のみ、動確は未実施
         - ダブルクリックで要素を入力フォームに変換/入力フォームから元の要素に戻す
-  - 実装：
+  - 実装量：
     - TypeScript：1308 (+92) [step]、SCSS：655 (+0) [step]、HTML：281 (+0) [step] 
 
 - 8/10週
-  - 予定
+  - 予定：
+    - 実装(View～ViewModel)：~~Update Task 続き~~ View周りリファクタ
+      - ~~動確：ダブルクリックで要素を入力フォームに変換/入力フォームから元の要素に戻す~~
+      - ~~(やる余裕あれば) 上記のViewの変更をViewModelに反映する処理追加~~
+  - 実績：
+    - 実装(View～ViewModel): View周りリファクタ
+      - Todoコンポーネントのダブルクリックで変換する要素を（子コンポーネント）クラス化
+        - それに伴い、ComponentとHandlerの依存関係を一点に集約
+        - 教訓：何かしら操作できる要素は最初からクラス化しといて損はなさそう
+  - 実装量：
+    - TypeScript：1540 (+232) [step]、SCSS：655 (+0) [step]、HTML：281 (+0) [step] 
+
+- 8/17週
+  - 予定：
     - 実装(View～ViewModel)：Update Task 続き
       - 動確：ダブルクリックで要素を入力フォームに変換/入力フォームから元の要素に戻す
-      - (やる余裕あれば) 上記のViewの変更をViewModelに反映する処理追加
+      - (やる余裕あれば) 上記のViewの変更をViewModelに反映する処理追加 & ViewとViewModel間の依存関係一点集約
 
 
-## Todo
+## TODO
 - パッケージ構成見直し
-- ViewModelへの依存一極化
-- 過剰な改行をなくすために再フォーマット
+- ViewとViewModel間の依存関係一点集約

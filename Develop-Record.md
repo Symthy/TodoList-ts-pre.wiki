@@ -152,7 +152,7 @@
         - それに伴い、ComponentとHandlerの依存関係を一点に集約
         - 教訓：何かしら操作できる要素は最初からクラス化しといて損はなさそう
   - 実装量：
-    - TypeScript：1540 (+232) [step]、SCSS：655 (+0) [step]、HTML：281 (+0) [step] 
+    - TypeScript：1461 (+153) [step]、SCSS：655 (+0) [step]、HTML：281 (+0) [step] 
 
 - 8/17週
   - 予定：
